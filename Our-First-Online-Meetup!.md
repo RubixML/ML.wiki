@@ -1,6 +1,6 @@
 Hello! Marc from WikiSuite has been kind enough to help organize an online meetup for us and their team and anyone else who would like to join and talk about the library. I'll be able to answer some questions, take suggestions, and hopefully articulate both our short-term and long-term goals for Rubix ML. If you plan to attend, count on a lighthearted session just to get to know each other a little bit better. I hope you can attend, here are the details.
 
-- Andrew
+-- Andrew
 
 **When:** Wednesday, August 5, 2020 Duration: 2 hours
 
