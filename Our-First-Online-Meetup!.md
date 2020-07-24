@@ -11,14 +11,14 @@ Hello! Marc from WikiSuite has been kind enough to help organize an online meetu
 **Why:** for everyone to get to know everyone.
 
 **Who:**
-Andrew (Rubix ML founder)
-Marc (WikiSuite founder)
-Roberto (Tiki developer)
-Victor (Tiki developer)
-Jonny (Tiki developer)
-Simon (junior dev)
-Kevin (junior dev)
-Najia (junior dev)
+- Andrew (Rubix ML founder)
+- Marc (WikiSuite founder)
+- Roberto (Tiki developer)
+- Victor (Tiki developer)
+- Jonny (Tiki developer)
+- Simon (junior dev)
+- Kevin (junior dev)
+- Najia (junior dev)
 
 ... and anyone else who would like to join!
 
