@@ -19,6 +19,7 @@ Hello! Marc from WikiSuite has been kind enough to help organize an online meetu
 - Simon (junior dev)
 - Kevin (junior dev)
 - Najia (junior dev)
+- Rich (Web dev/ML engineer)
 
 ... and anyone else who would like to join!
 
