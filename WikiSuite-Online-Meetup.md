@@ -1,5 +1,7 @@
 Hello! Marc from WikiSuite has been kind enough to help organize an online meetup for us and their team. I hope you can attend, here are the details.
 
+> Note that this will be an introductory meeting only. We will not be discussing any goals or plans for Rubix ML either long-term or short-term in this session.
+
 -- Andrew
 
 **When:** Wednesday, August 5, 2020 Duration: 2 hours
