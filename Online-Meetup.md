@@ -1,4 +1,4 @@
-Hello! Marc from WikiSuite has been kind enough to help organize an online meetup for us and their team and anyone else who would like to join and talk about the library. I hope you can attend, here are the details.
+Hello! Marc from WikiSuite has been kind enough to help organize an online meetup for us and their team. I hope you can attend, here are the details.
 
 -- Andrew
 
@@ -11,7 +11,6 @@ Hello! Marc from WikiSuite has been kind enough to help organize an online meetu
 **Why:** for everyone to get to know everyone.
 
 **Who:**
-- Andrew (Rubix ML founder)
 - Marc (WikiSuite founder)
 - Roberto (Tiki developer)
 - Victor (Tiki developer)
@@ -20,8 +19,7 @@ Hello! Marc from WikiSuite has been kind enough to help organize an online meetu
 - Kevin (junior dev)
 - Najia (junior dev)
 - Rich (Web dev/ML engineer)
-
-... and anyone else who would like to join!
+- Andrew (Rubix ML founder)
 
 **Agenda**
 
