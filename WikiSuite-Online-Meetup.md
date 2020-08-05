@@ -1,4 +1,4 @@
-Hello! Marc from WikiSuite has been kind enough to help organize an online meetup for us and their team. I hope you can attend, here are the details.
+Hello! Marc from WikiSuite has been kind enough to help organize an online meetup for us and their team and anyone else that wants to attend. I hope you make it, here are the details.
 
 > Note that this will be an introductory meeting only. We will not be discussing any goals or plans for Rubix ML either long-term or short-term in this session.
 
